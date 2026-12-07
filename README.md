@@ -1,6 +1,6 @@
 # ChatApp (React Native client)
 
-A real-time chat app for Android and iOS, built with React Native CLI and TypeScript. It works with the [chat_new_backend](https://github.com/sourav123-4/chat_new_backend) API.
+A real-time chat app for Android and iOS, built with React Native CLI and TypeScript. It works with the [realtime-chat-backend](https://github.com/sourav123-4/realtime-chat-backend) API.
 
 ## Features
 
